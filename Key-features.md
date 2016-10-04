@@ -1,4 +1,3 @@
-##Key features
 - To prepare for meetings
 - To invite participators
 - To appoint roles to participants
